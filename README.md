@@ -58,11 +58,11 @@ The skill starts the discovery phase and asks 6 to 8 calibration questions befor
 
 ## Voice rules
 
-The skill bakes in a specific writing voice for client deliverables. No em dashes. No hyphens in flowing prose (compound modifiers and technical identifiers like `kol-real` are fine). No prescriptive language: describe what the data shows and let the client decide. English translation appears alongside every Chinese term on first occurrence (例如 通勤 (commute), 宋雨琦 (Yuqi)). Internal column names like `lcc` never reach client copy: the client facing label is "engagement", defined as a 4 field sum (likes, comments, shares, collects). The tone is moderator playbook, not consultant methodology.
+The skill bakes in a specific writing voice for client deliverables. No em dashes. No hyphens in flowing prose (compound modifiers and technical identifiers like `kol-real` are fine). No prescriptive language: describe what the data shows and let the client decide. English translation appears alongside every Chinese term on first occurrence (例如 通勤 (commute), 松弛感 (relaxed feel)). Internal column names like `lcc` never reach client copy: the client facing label is "engagement", defined as a 4 field sum (likes, comments, shares, collects). The tone is moderator playbook, not consultant methodology.
 
 ## Methodology origin
 
-This skill was developed during a real China consumer research engagement, a brand resonance study on Xiaohongshu for a US fashion accessories label. The 5 audit lessons it codifies came from contamination problems discovered mid study and were too expensive to rediscover on the next engagement.
+This skill was developed during a real China consumer research engagement on Xiaohongshu. The 5 audit lessons it codifies came from contamination problems discovered mid study and were too expensive to rediscover on the next engagement.
 
 ## License
 

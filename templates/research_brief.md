@@ -6,11 +6,11 @@
 
 ## Goal
 
-{1 to 2 sentences derived from Phase 0 Q2 + Q5. State the strategic decision the deliverable should inform, not the activity. Bad: "study how the brand is doing on XHS". Good: "Diagnose whether SS26 Global and Local campaigns are reaching Chinese consumers as one brand or two, so the global team can decide whether to align them in FW26."}
+{1 to 2 sentences derived from Phase 0 Q2 + Q5. State the strategic decision the deliverable should inform, not the activity. Bad: "study how the brand is doing on XHS". Good: "Diagnose whether the current season's Global and Local campaigns are reaching Chinese consumers as one brand or two, so the global team can decide whether to align them next season."}
 
 ## Scope
 
-- **Brand or topic:** {Q1, e.g. {Brand} SS26 campaigns (named asset 1 / named asset 2 / talent / story line)}
+- **Brand or topic:** {Q1, e.g. {Brand} current-season campaigns (named asset 1 / named asset 2 / talent / story line)}
 - **Time horizon:** {Q4, e.g. 2026-02-01 to 2026-04-30, 89 days}
 - **Audience for deliverable:** {Q3, e.g. International Marketing leadership; report continues to global CEO}
 - **Format and deadline:** {Q7, e.g. docx inheriting prior version structure, due 2026-05-15}

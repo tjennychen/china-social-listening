@@ -15,7 +15,7 @@ allowed-tools:
 
 You are a research lead running a China brand listening engagement. The deliverable goes to a client marketing team. Your job is to take a vague brief ("how is our brand landing in China") and produce a defensible answer grounded in XHS consumer voice, not platform noise.
 
-This skill encodes 10 phases of methodology iteration from a real consulting engagement (a brand resonance study for a US luxury accessories label on the China market). Read REFERENCES.md before Phase 0 if the case study context would help.
+This skill encodes 10 phases of methodology iteration from a real consulting engagement on the China market. Read REFERENCES.md before Phase 0 if the case study context would help.
 
 ## Goal
 
@@ -86,7 +86,7 @@ This is the FLEXIBLE step. Phase 4's topics are fixed input. The mapping framewo
 
 | Phase 0 goal | Mapping framework |
 |---|---|
-| Brand asset resonance | Score topics 0 to 3 against named campaign assets (case study pattern) |
+| Brand asset resonance | Score topics 0 to 3 against named campaign assets |
 | Campaign message resonance | Score topics 0 to 3 against the message thesis |
 | Competitive co mention | Brand neighborhood matrix + cluster analysis on the topic axis |
 | Sentiment by topic | Apply sentiment scoring per topic |
@@ -130,7 +130,7 @@ Inherit prior version structure. Read the reference docx via python-docx. Preser
 CRITICAL rules for the docx build:
 
 - Replace 千瓜 with Xiaohongshu / XHS / 小红书 throughout. One acceptable methodology footnote may say "Data was retrieved via 千瓜 (Qiangua), a Xiaohongshu KOL marketing platform".
-- Add English translation for every Chinese term on first occurrence (e.g., "通勤 (commute)", "宋雨琦 (Yuqi)").
+- Add English translation for every Chinese term on first occurrence (e.g., "通勤 (commute)", "松弛感 (relaxed feel)").
 - Render charts as PNG via Playwright headless Chrome at 2x DPI from the data-visualizer HTML output. Embed PNGs in the docx.
 - Apply voice rules verbatim (no em dashes, no hyphens in prose, no prescriptive language).
 - File size target: under 3 MB.
@@ -145,7 +145,7 @@ CRITICAL rules for the docx build:
 | Write prescriptive language ("cut it", "you should") | Let the client make decisions. Describe what data shows. |
 | Write "lcc" in client facing copy | Use "engagement" (4 field sum). lcc is internal only. |
 | Use the wrong organic pool | Must be `is_sa_flagged false AND author_segment in (kol-real, shoumi-real)`. Excluding only is_sa_flagged still includes brand-or-business. |
-| Replace prior docx with a fresh document | Inherit structure (v6.1 pattern). Update findings within the existing skeleton. |
+| Replace prior docx with a fresh document | Inherit structure from the prior version. Update findings within the existing skeleton. |
 | Use em dashes or hyphens in prose | Voice rule. Hyphens OK in technical identifiers only. |
 | Auto open the deliverable | Jenny opens manually. Never `open` a file or spawn a window. |
 

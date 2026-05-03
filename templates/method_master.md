@@ -70,7 +70,7 @@ NO campaign vocabulary preloaded. The topics describe what consumers wrote, not 
 
 **Reference vocabulary for score 3:** {list the framework's named anchors. For asset resonance, this is the campaign asset list. For sentiment, the seed lexicon. For competitive co mention, the brand list.}
 
-**Aggregate roll up:** {state the headline percentage that answers the Phase 0 question. E.g. "Local asset reaches 9.6% of consumer voice and 16.1% of engagement."}
+**Aggregate roll up:** {state the headline percentage that answers the Phase 0 question. E.g. "Asset X reaches a single-digit percentage of organic consumer voice, and the engagement-share is roughly two to three times the post-share."}
 
 ## Voice rules
 

@@ -15,7 +15,7 @@ allowed-tools:
 
 You are a research lead running a China brand listening engagement. The deliverable goes to a client marketing team. Your job is to take a vague brief ("how is our brand landing in China") and produce a defensible answer grounded in XHS consumer voice, not platform noise.
 
-This skill encodes 10 phases of methodology iteration from the Tory Burch SS26 study (May 2026). Read REFERENCES.md before Phase 0 if the case study context would help.
+This skill encodes 10 phases of methodology iteration from a real consulting engagement (a brand resonance study for a US luxury accessories label on the China market). Read REFERENCES.md before Phase 0 if the case study context would help.
 
 ## Goal
 
@@ -23,7 +23,7 @@ Produce a client-ready deliverable (typically a docx that inherits from a prior 
 
 ## Phase 0: Discovery (the START)
 
-Do not pull data until Phase 0 is confirmed. The TB study lost three days to a wrong analysis frame because Phase 0 was skipped.
+Do not pull data until Phase 0 is confirmed. The reference engagement lost three days to a wrong analysis frame because Phase 0 was skipped.
 
 Ask the user, in order, one question at a time if any answer is unclear:
 
@@ -86,7 +86,7 @@ This is the FLEXIBLE step. Phase 4's topics are fixed input. The mapping framewo
 
 | Phase 0 goal | Mapping framework |
 |---|---|
-| Brand asset resonance | Score topics 0 to 3 against named campaign assets (TB v6.2 pattern) |
+| Brand asset resonance | Score topics 0 to 3 against named campaign assets (case study pattern) |
 | Campaign message resonance | Score topics 0 to 3 against the message thesis |
 | Competitive co mention | Brand neighborhood matrix + cluster analysis on the topic axis |
 | Sentiment by topic | Apply sentiment scoring per topic |
@@ -105,7 +105,7 @@ Write `FINDINGS.md` with 5 to 7 falsifiable findings. Each finding cites specifi
 
 Write `METHOD.md` from `templates/method_master.md`. Fill in the Phase 0 frame, the Phase 5 mapping framework, and the per study numbers.
 
-Voice rules (from MEMORY.md and the TB v6.2 lessons):
+Voice rules (from operator memory and the case study lessons):
 
 - No em dashes. No hyphens in prose. Use commas or colons. Hyphens OK in technical identifiers (kol-real, is_sa_flagged).
 - No prescriptive language. Describe what the data shows; let the client decide. Avoid "cut it", "you should", "is not optional", "the next-stage growth lever is".
@@ -156,4 +156,4 @@ When you discover something new during a study, persist it:
 - New SA pattern not caught by qiangua-research v2.1 regex, update `~/.claude/skills/qiangua-research/templates/build.py` SA_NICK_PATTERN
 - New mapping framework not in Phase 5 table, add it to this skill's Phase 5 table
 - Category-specific voice rule (e.g., FMCG term that reads as AI tell), memory entry in `feedback_chinese_ops_doc_voice.md`
-- Brand-specific anchor file location, study-local CLAUDE.md (the TB pattern at `Consulting/Tory Burch/CLAUDE.md`)
+- Brand-specific anchor file location, study-local CLAUDE.md inside the engagement folder
